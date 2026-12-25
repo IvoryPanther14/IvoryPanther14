@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello world, I'm IvoryPanther14 🍃
 
-<!--
-**IvoryPanther14/IvoryPanther14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer. Building one commit at a time.
 
-Here are some ideas to get you started:
+> Hello, I'm a data scientist. Always learning something new. Writes JavaScript & React. Native Czech, conversational Turkish. 🧪
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Rust & Linux`
+- `C & Linux`
+- `TypeScript & React`
+- `R`
+- `TypeScript & Node.js`
+- `JavaScript & React`
+- 🔭 Currently building a home lab setup
+- 📍 Based in Barcelona Spain
+- 🎯 Interested in Python and clean code
+- Conversational French
+- Enjoys cooking and baking bread
+- Usually outside when the weather cooperates
+
+_Thanks for stopping by!_
